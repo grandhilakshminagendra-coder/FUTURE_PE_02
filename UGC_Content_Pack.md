@@ -1,4 +1,4 @@
-# UGC Ad Content Pack: Zenith Academy (Vizag)
+# UGC Ad Content Pack: Nova Learning Center
 
 ## 🪝 Multiple Hooks (The Scroll-Stoppers)
 1. **The POV:** "POV: You're a Vizag student who finally stopped crying over Physics."
