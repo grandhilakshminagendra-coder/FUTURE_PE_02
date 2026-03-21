@@ -1,5 +1,5 @@
 # Task 02: UGC Ad Content Creation System
-**Product:** Zenith Academy (Educational Coaching Institute, Vizag)
+**Product:** Nova Learning Center(Educational Coaching Institute)
 
 ## 🎯 Objective
 To build an AI-powered prompt system that generates authentic, high-converting UGC-style ads that feel human and relatable to the local student community.
